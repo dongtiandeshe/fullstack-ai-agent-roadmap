@@ -343,13 +343,13 @@ git push origin main
 
 ## 我学完了吗？✅ checklist
 
-- [ ] 能讲清楚 工作区/暂存区/本地仓库/远程仓库 四个区域
-- [ ] 会用 init / add / commit / push / pull
-- [ ] 会建分支并合并
-- [ ] 配好了 SSH key，能免密 push
+- [x] 能讲清楚 工作区/暂存区/本地仓库/远程仓库 四个区域
+- [x] 会用 init / add / commit / push / pull
+- [x] 会建分支并合并
+- [x] 配好了 SSH key，能免密 push
 - [ ] 装了 gh CLI 并 `gh auth login`
-- [ ] 完成了人生第一个 PR
-- [ ] 提交信息会用约定式规范
-- [ ] 遇到 merge conflict 不慌
+- [x] 完成了人生第一个 PR
+- [x] 提交信息会用约定式规范
+- [x] 遇到 merge conflict 不慌
 
 全部打勾 → 进入下一节《命令行终端基础》🚀

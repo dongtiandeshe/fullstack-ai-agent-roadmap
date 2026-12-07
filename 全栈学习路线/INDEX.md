@@ -118,17 +118,17 @@ tags:
 
 ### 06 - AI 应用开发
 
-| Week | 标题 | 链接 |
-|------|------|------|
-| W25 | LLM API 基础（Claude / OpenAI） | [[06-AI应用开发/01-LLM-API基础]] |
-| W25 | Prompt 工程 | [[06-AI应用开发/02-Prompt工程]] |
-| W26 | 流式输出 SSE | [[06-AI应用开发/03-流式输出]] |
-| W26 | Tool Calling / Function Call | [[06-AI应用开发/04-Tool-Calling]] |
-| W27 | Embedding 与向量检索 | [[06-AI应用开发/05-Embedding检索]] |
-| W27 | RAG 完整流程 | [[06-AI应用开发/06-RAG] |
-| W28 | 多模态（图像/音频） | [[06-AI应用开发/07-多模态]] |
-| W28 | Prompt 注入与安全 | [[06-AI应用开发/08-Prompt安全]] |
-| W29 | 实战：AskMyDocs 雏形 | [[06-AI应用开发/09-实战-AskMyDocs]] |
+| Week | 标题                           | 链接                            |
+| ---- | ---------------------------- | ----------------------------- |
+| W25  | LLM API 基础（Claude / OpenAI）  | [[06-AI应用开发/01-LLM-API基础]]    |
+| W25  | Prompt 工程                    | [[06-AI应用开发/02-Prompt工程]]     |
+| W26  | 流式输出 SSE                     | [[06-AI应用开发/03-流式输出]]         |
+| W26  | Tool Calling / Function Call | [[06-AI应用开发/04-Tool-Calling]] |
+| W27  | Embedding 与向量检索              | [[06-AI应用开发/05-Embedding检索]]  |
+| W27  | RAG 完整流程                     | [[06-AI应用开发/06-RAG]]          |
+| W28  | 多模态（图像/音频）                   | [[06-AI应用开发/07-多模态]]          |
+| W28  | Prompt 注入与安全                 | [[06-AI应用开发/08-Prompt安全]]     |
+| W29  | 实战：AskMyDocs 雏形              | [[06-AI应用开发/09-实战-AskMyDocs]] |
 
 ### 07 - Agent 与多步推理
 
