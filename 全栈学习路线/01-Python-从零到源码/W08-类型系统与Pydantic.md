@@ -388,7 +388,9 @@ if __name__ == "__main__":
 <summary>👀 参考答案</summary>
 
 ```python
-from pydantic import model_validator
+from datetime import datetime
+from typing import Literal
+from pydantic import BaseModel, Field, model_validator
 
 class Task(BaseModel):
     id: int
@@ -399,10 +401,12 @@ class Task(BaseModel):
 
     @model_validator(mode="after")
     def check_due(self):
-        if self.due and self.due < self.created_at:
+        if self.due and self.due &lt; self.created_at: 
             raise ValueError("due 不能早于 created_at")
         return self
+
 ```
+
 </details>
 
 ---
