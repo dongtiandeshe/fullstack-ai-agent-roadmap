@@ -436,15 +436,15 @@ if __name__ == "__main__":
 
 ## 12. Checklist
 
-- [ ] 能说清 Pretrain / SFT / RLHF 三阶段
-- [ ] 能背出 2026 年 5 家主流厂商的旗舰名字
-- [ ] API Key 已配好，第一个请求跑通
-- [ ] system / user / assistant 三角色不混
-- [ ] 流式输出能跑
-- [ ] Extended thinking 至少试过一次
-- [ ] 知道 429 / 529 怎么处理
-- [ ] 多模态（图 + PDF）至少各试一次
-- [ ] 用 count_tokens 算过一次成本
+- [x] 能说清 Pretrain / SFT / RLHF 三阶段
+- [x] 能背出 2026 年 5 家主流厂商的旗舰名字
+- [x] API Key 已配好，第一个请求跑通
+- [x] system / user / assistant 三角色不混
+- [x] 流式输出能跑
+- [x] Extended thinking 至少试过一次
+- [x] 知道 429 / 529 怎么处理
+- [x] 多模态（图 + PDF）至少各试一次
+- [x] 用 count_tokens 算过一次成本
 - [ ] prompt caching 能正确写 cache_control
 - [ ] Ollama 本地跑通一个开源模型
 - [ ] chat CLI 完成且支持流式 + 切模型
